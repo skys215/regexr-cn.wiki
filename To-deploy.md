@@ -1,4 +1,4 @@
 
 `gulp deploy`
 
-`rsync -r ./deploy/ root@somehost:/var/www/html/regexr`
+`rsync -r ./build/ root@somehost:/var/www/html/regexr`
